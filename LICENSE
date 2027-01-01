@@ -1,1 +1,302 @@
-zenclient 
+ZEN CLIENT
+
+PROPRIETARY SOFTWARE LICENSE & TERMS OF USE
+
+Copyright © 2027 ZEN CLIENT. All Rights Reserved.
+
+Project: ZEN CLIENT
+Project Type: Minecraft Java Mobile Client
+Platform: Android
+Target Game Version: Minecraft Java Edition 1.21.11
+Official Website: https://zenclient.bond/
+Official Discord: https://dsc.gg/zenclientofficial
+License Type: Proprietary – All Rights Reserved
+Effective Year: 2027
+
+---
+
+1. INTRODUCTION
+
+This Proprietary Software License Agreement ("Agreement") governs the access, viewing, use, distribution, modification, and other activities involving ZEN CLIENT.
+
+ZEN CLIENT is an independent Minecraft Java mobile client project developed with the goal of providing Android users with a customized, performance-focused, and feature-rich Minecraft Java experience.
+
+This project includes original software components, source code, graphical assets, user interface designs, branding materials, documentation, and other associated resources.
+
+By accessing, viewing, downloading, or using any materials from this repository, you acknowledge that you have read and understood the applicable terms of this Agreement.
+
+If you do not agree with these terms, you must not use, copy, modify, or redistribute the protected materials beyond what applicable law permits.
+
+2. OWNERSHIP & COPYRIGHT
+
+All original materials included in ZEN CLIENT are protected by applicable copyright and intellectual property laws.
+
+Unless otherwise stated, ownership of the original project materials belongs to ZEN CLIENT and its respective copyright holders.
+
+Protected materials include, but are not limited to:
+
+- Original source code.
+- Application architecture and implementation.
+- Original user interface designs.
+- Client interface elements.
+- Original graphics and visual assets.
+- Logos and brand identities.
+- Custom icons and illustrations.
+- Original documentation.
+- Website designs and original content.
+- Promotional graphics and media.
+- Project-specific configurations.
+- Original client features and implementations.
+- Other proprietary project materials.
+
+No ownership rights are transferred to users, visitors, contributors, or third parties through access to this repository.
+
+3. PERMITTED ACCESS
+
+This repository may be publicly accessible for project transparency, documentation, development information, and community reference.
+
+Unless separate written permission is granted, public access does not provide permission to:
+
+- Reuse the original project commercially.
+- Publish modified versions.
+- Redistribute the project.
+- Create unauthorized copies.
+- Claim ownership of the project.
+- Rebrand the original software.
+- Use protected assets in unrelated projects.
+
+Viewing repository content does not automatically grant a software license.
+
+4. RESTRICTIONS ON USE
+
+Without prior written authorization from the applicable copyright holder, the following activities are prohibited to the extent permitted by applicable law:
+
+4.1 Copying
+
+Copying or reproducing substantial portions of original ZEN CLIENT materials for unauthorized distribution or use.
+
+4.2 Redistribution
+
+Redistributing original or modified versions of protected project materials through websites, repositories, file-sharing platforms, or other distribution channels.
+
+4.3 Modification
+
+Modifying, adapting, republishing, or creating derivative distributions of proprietary project materials without authorization.
+
+4.4 Commercial Exploitation
+
+Selling, sublicensing, monetizing, or commercially exploiting protected project materials without written permission.
+
+4.5 Rebranding
+
+Removing original branding and presenting ZEN CLIENT materials as another independently developed product.
+
+4.6 Unauthorized Publication
+
+Publishing proprietary project materials as another person's or organization's original work.
+
+4.7 Misrepresentation
+
+Claiming to be an official representative, developer, owner, or authorized distributor of ZEN CLIENT without proper authorization.
+
+5. BRANDING & TRADEMARKS
+
+The ZEN CLIENT name, logo, visual identity, branding elements, and associated original promotional materials are protected project assets.
+
+The following restrictions apply:
+
+- The ZEN CLIENT name must not be used to misrepresent an unofficial product as official.
+- The original logo must not be used to falsely imply endorsement.
+- Official branding must not be used for unauthorized commercial products.
+- Project identity must not be copied to create confusingly similar competing distributions.
+- Official promotional materials must not be falsely attributed to unrelated organizations.
+
+Any third-party trademarks remain the property of their respective owners.
+
+6. SOURCE CODE & REPOSITORY
+
+The source code and repository contents may be made available for public viewing.
+
+However, unless an explicit license or written authorization states otherwise, repository visibility must not be interpreted as permission to:
+
+- Fork and publicly redistribute the project.
+- Publish unauthorized builds.
+- Release modified APK files.
+- Republish proprietary source code.
+- Remove copyright notices.
+- Distribute modified project packages.
+- Present the original codebase as independently owned software.
+
+Repository access and intellectual property permissions are separate matters.
+
+7. SOFTWARE DISTRIBUTION
+
+Official ZEN CLIENT releases should be obtained through authorized distribution channels.
+
+Official distribution website:
+
+https://zenclient.bond/
+
+Users are encouraged to avoid unofficial builds and unauthorized distributions.
+
+ZEN CLIENT does not guarantee the authenticity, security, compatibility, or functionality of unofficial copies distributed by third parties.
+
+Unauthorized modifications may introduce security vulnerabilities, compatibility problems, or unexpected behavior.
+
+8. THIRD-PARTY SOFTWARE & DEPENDENCIES
+
+ZEN CLIENT may use third-party libraries, software components, frameworks, tools, modifications, and other resources.
+
+Such materials remain subject to their respective copyright holders and license agreements.
+
+Nothing in this Agreement transfers ownership of third-party materials to ZEN CLIENT.
+
+Where applicable:
+
+- Third-party licenses must be respected.
+- Required copyright notices must be preserved.
+- Attribution requirements must be followed.
+- Open-source components must be used according to their individual licenses.
+- Third-party trademarks must not be represented as ZEN CLIENT property.
+
+In the event of a conflict, the applicable third-party license governs the relevant third-party component.
+
+9. CONTRIBUTIONS
+
+Contributions to ZEN CLIENT may be accepted through authorized project development channels.
+
+Submitting a contribution does not automatically transfer ownership of unrelated project materials.
+
+By submitting original contributions, contributors confirm that:
+
+1. They have the necessary rights to submit their contribution.
+2. Their submission does not knowingly violate another party's intellectual property rights.
+3. They understand that the contribution may be reviewed, modified, included, or rejected by the project maintainers.
+4. Any applicable contribution terms must be followed.
+
+Specific contribution ownership and licensing arrangements may be established separately in writing.
+
+10. SECURITY & RESPONSIBLE DISCLOSURE
+
+Users and researchers are encouraged to report security vulnerabilities responsibly.
+
+Security concerns should be reported through official ZEN CLIENT communication channels.
+
+Please do not publicly expose:
+
+- Private authentication credentials.
+- Access tokens.
+- Sensitive account information.
+- Private user data.
+- Confidential security information.
+
+Security reports should contain enough technical information to help the maintainers understand and investigate the issue.
+
+11. DISCLAIMER OF WARRANTIES
+
+ZEN CLIENT and its original materials are provided on an "AS IS" and "AS AVAILABLE" basis, to the extent permitted by applicable law.
+
+No express or implied warranties are provided unless required by applicable law or separately agreed in writing.
+
+The project does not guarantee:
+
+- Uninterrupted availability.
+- Compatibility with every Android device.
+- Compatibility with every Minecraft configuration.
+- Error-free operation.
+- Specific performance or FPS results.
+- Compatibility with every third-party modification.
+- Permanent availability of online services.
+
+Software behavior may vary depending on device hardware, operating system, Minecraft configuration, network conditions, and third-party dependencies.
+
+12. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, ZEN CLIENT and its maintainers shall not be responsible for indirect, incidental, special, or consequential damages arising from unauthorized use, unofficial distributions, or third-party modifications.
+
+Nothing in this section excludes liability that cannot legally be excluded under applicable law.
+
+Users are responsible for ensuring that their use of the software complies with applicable laws and relevant third-party terms.
+
+13. TERMINATION OF PERMISSION
+
+Any permission granted through a separate written authorization may be subject to conditions and may be terminated according to those conditions.
+
+If a user violates the applicable authorization terms, the relevant permission may be revoked.
+
+Upon termination, the user must stop the activities covered by the revoked permission, subject to applicable law.
+
+14. LICENSE MODIFICATIONS
+
+ZEN CLIENT reserves the right to update, revise, or replace this Agreement for future versions of the project.
+
+Changes may be published through the official repository.
+
+Unless otherwise specified, changes do not automatically alter the terms of an earlier separate written agreement.
+
+Users should review the current LICENSE file when accessing or using new project releases.
+
+15. INDEPENDENT PROJECT DISCLAIMER
+
+ZEN CLIENT is an independent third-party Minecraft Java mobile client project.
+
+ZEN CLIENT is not affiliated with, endorsed by, sponsored by, or officially associated with:
+
+- Mojang Studios.
+- Microsoft Corporation.
+- Minecraft.
+- Any other organization unless explicitly stated.
+
+Minecraft and its associated trademarks belong to their respective owners.
+
+This license does not claim ownership over Minecraft, Mojang Studios' materials, or any third-party intellectual property.
+
+16. GOVERNING LAW
+
+This Agreement is subject to applicable intellectual property and copyright laws.
+
+Any interpretation or enforcement of this Agreement must respect mandatory applicable legal requirements.
+
+Nothing in this Agreement is intended to remove rights that cannot legally be restricted.
+
+17. PERMISSIONS & AUTHORIZATION
+
+For requests involving:
+
+- Commercial use.
+- Redistribution permissions.
+- Source code licensing.
+- Branding authorization.
+- Partnership opportunities.
+- Special project permissions.
+- Other licensing inquiries.
+
+Please contact the official ZEN CLIENT project team.
+
+Official Website:
+https://zenclient.bond/
+
+Official Discord:
+https://dsc.gg/zenclientofficial
+
+Written authorization must be obtained from the relevant rights holder before undertaking activities that require permission under this Agreement.
+
+18. FINAL NOTICE
+
+All original ZEN CLIENT project materials remain protected by their applicable intellectual property rights.
+
+Public repository access does not grant unrestricted rights to copy, modify, distribute, sell, or commercially exploit proprietary project materials.
+
+Unauthorized use may result in action under applicable laws.
+
+---
+
+ZEN CLIENT
+
+Play Minecraft Java on Mobile.
+
+Proudly built for the Minecraft mobile community.
+
+Copyright © 2027 ZEN CLIENT.
+
+ALL RIGHTS RESERVED.
