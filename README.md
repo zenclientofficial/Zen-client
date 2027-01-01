@@ -1,28 +1,106 @@
-# Zen Client
+ZEN CLIENT
 
-A rebranded, enhanced, and rebuilt client release designed for smoother performance, cleaner structure, and a better overall experience.
+<p align="center">
+  <img src="https://zenclient.bond/favicon.ico" width="100" alt="ZEN CLIENT Logo">
+</p><h1 align="center">ZEN CLIENT</h1><p align="center">
+  <strong>Play Minecraft Java on Mobile.</strong>
+</p><p align="center">
+  A mobile-focused Minecraft Java client experience designed for performance, customization and convenience.
+</p><p align="center">
+  <a href="https://zenclient.bond/">Website</a> •
+  <a href="https://dsc.gg/zenclientofficial">Discord</a> •
+  <a href="https://zenclient.bond/">Download</a>
+</p>---
 
-## Download
-* **Latest APK (`v1.0.0`):** [Download ZenClient-Advanced-1.0.0-debug.1.apk](https://github.com/zenclientofficial/Zen-client/releases/download/v1.0.0/ZenClient-Advanced-1.0.0-debug.1.apk)
-* **All Releases:** Check the [Releases](https://github.com/zenclientofficial/Zen-client/releases) section for builds and source archives.
+About
 
-## What's New & Included
-* **Rebuilt & Enhanced Core:** Improved internal structure, cleaner codebase, and updated build setup.
-* **Performance & Stability:** Smoother execution, reduced lag/stutter, and general stability refinements.
-* **Bug Fixes:** Resolved known issues and tightened overall reliability for everyday use.
-* **Documentation & Workflow Support:** Organized project structure with clear guides and build/release workflows.
+ZEN CLIENT is a Minecraft Java mobile client project focused on bringing a better and more customizable Java Edition experience to Android devices.
 
-## Installation Guide
-1. Download `ZenClient-Advanced-1.0.0-debug.1.apk` using the download link above.
-2. Open the downloaded file on your device and allow installation from unknown sources if prompted.
-3. Launch **Zen Client** and enjoy.
+Built with mobile players in mind, ZEN CLIENT aims to combine performance, customization and useful client-side features in one place.
 
-## Community & Support
-* **Discord Server:** [Join Zen Client Discord](https://dsc.gg/zenclientofficial)
-* **Issues & Feedback:** Found a bug or have a suggestion? Open an **Issue** in this repository.
+Features
 
-## Preview
-<img width="1604" height="720" alt="Screenshot_20261212-105724" src="https://github.com/user-attachments/assets/f499d20c-5f8f-4cd5-8bab-9d1162f365e2" />
-<img width="1604" height="720" alt="Screenshot_20261212-105735" src="https://github.com/user-attachments/assets/ac9525b4-2dc5-486c-862b-48c3a33a5d2e" />
-<img width="1604" height="720" alt="Screenshot_20261212-105747" src="https://github.com/user-attachments/assets/56fdce5e-f502-491f-b34e-649e11b0b181" />
-<img width="1604" height="720" alt="Screenshot_20261212-105758" src="https://github.com/user-attachments/assets/6adeea04-a7c2-4b06-bbbf-037e75f73da0" />
+- Performance Optimization – Performance-focused settings for mobile devices.
+- Custom Controls – Mobile-friendly touch control experience.
+- Custom Skins – Personalize your Minecraft character.
+- Custom Capes – Customize your in-game appearance.
+- Performance Profiles – Options designed for different device capabilities.
+- Client UI – A customized client experience.
+- Minecraft Server Hub – Easy access to supported Minecraft servers.
+- Mod Support – Extend the gameplay experience with supported modifications.
+
+Compatibility
+
+Information| Details
+Client| ZEN CLIENT
+Platform| Android
+Game Edition| Minecraft Java Edition
+Target Version| 1.21.11
+Latest Release| v1.1.0
+Project Status| Stable
+
+Screenshots
+
+<p align="center">
+  <!-- Add official ZEN CLIENT screenshots here -->
+</p>Installation
+
+1. Visit the official ZEN CLIENT website.
+2. Download the latest available release.
+3. Install the APK on your Android device.
+4. Open ZEN CLIENT and configure your settings.
+5. Launch Minecraft and enjoy!
+
+Download
+
+Get ZEN CLIENT from the official website:
+
+https://zenclient.bond/
+
+Always use official download sources to get the latest release.
+
+Community
+
+Join the ZEN CLIENT community to get updates, report bugs, share feedback and connect with other players.
+
+- Discord: https://dsc.gg/zenclientofficial
+- Website: https://zenclient.bond/
+
+Bug Reports & Feedback
+
+Found a bug or have a suggestion?
+
+Please report it through our official community or the project's GitHub issue tracker.
+
+When reporting a bug, include:
+
+- Device model
+- Android version
+- Minecraft version
+- ZEN CLIENT version
+- Description of the issue
+- Screenshots or logs, if available
+
+Project Goals
+
+Our goal is to make ZEN CLIENT a recognizable Minecraft Java mobile client with a focus on:
+
+- Better mobile gameplay.
+- Improved performance.
+- Useful customization.
+- A growing Minecraft community.
+- Continuous updates and improvements.
+
+License
+
+See the repository's LICENSE file for licensing and usage information.
+
+---
+
+<p align="center">
+  **ZEN CLIENT**
+  <br>
+  Made for Minecraft Java Mobile Players.
+  <br><br>
+  © 2027 ZEN CLIENT. All rights reserved.
+</p>
