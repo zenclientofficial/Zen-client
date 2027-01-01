@@ -1,338 +1,373 @@
-<p align="center">
-  <img src="assets/readme-banner.png" width="100%" alt="ZEN CLIENT — Play Minecraft Java on Mobile">
-</p>
-
-<h1 align="center">ZEN CLIENT</h1>
-
-<p align="center"><strong>Play Minecraft Java on Mobile.</strong></p>
+👑 ZEN CLIENT
 
 <p align="center">
-  A Minecraft Java mobile client experience for Android, focused on performance,
-  customization, convenient version selection and community features.
-</p>
+  <img src="assets/readme-banner.png" width="100%" alt="ZEN CLIENT Banner">
+</p><h1 align="center">ZEN CLIENT</h1><p align="center">
+  <strong>Play Minecraft Java on Mobile.</strong>
+</p><p align="center">
+  A new way to experience Minecraft Java Edition on Android.
+  <br>
+  Built with performance, customization and the mobile Minecraft community in mind.
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Version-1.1.0-8B5CF6?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Minecraft-Java%201.21.11-55AA55?style=for-the-badge" alt="Minecraft">
+  <img src="https://img.shields.io/badge/Status-Stable-22C55E?style=for-the-badge" alt="Stable">
+  <img src="https://img.shields.io/badge/Made%20in-Bangladesh-006A4E?style=for-the-badge" alt="Bangladesh">
+</p><p align="center">
+  <a href="https://zenclient.bond/"><strong>🌐 Official Website</strong></a> •
+  <a href="https://dsc.gg/zenclientofficial"><strong>💬 Discord Community</strong></a> •
+  <a href="https://zenclient.bond/"><strong>⬇️ Download</strong></a>
+</p>---
 
-<p align="center">
-  <a href="https://zenclient.bond/">Website</a> ·
-  <a href="https://dsc.gg/zenclientofficial">Discord</a> ·
-  <a href="https://zenclient.bond/">Download</a>
-</p>
+🌍 About ZEN CLIENT
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Game-Minecraft%20Java-4B8B3B?style=flat-square" alt="Minecraft Java">
-  <img src="https://img.shields.io/badge/Version%20Types-Stable%20%7C%20Snapshot%20%7C%20Pre--release-5479A8?style=flat-square" alt="Version support">
-  <img src="https://img.shields.io/badge/Release-v1.1.0-555555?style=flat-square" alt="Release v1.1.0">
-</p>
+ZEN CLIENT is a Minecraft Java mobile client project built to bring a customized and feature-rich Minecraft Java Edition experience to Android users.
+
+Developed with a focus on mobile gameplay, ZEN CLIENT combines client customization, performance-focused options, mobile controls, cosmetics and community features into one experience.
+
+🇧🇩 Proudly built for the Minecraft community of Bangladesh.
+
+ZEN CLIENT aims to make Minecraft Java more accessible and enjoyable for mobile players, while building a strong community around mobile Java gaming.
+
+Our vision is to establish ZEN CLIENT as a recognizable name in Bangladesh's Minecraft Java mobile ecosystem and beyond.
+
+🇧🇩 Made for Bangladesh
+
+ZEN CLIENT is a Bangladesh-focused Minecraft Java mobile client project.
+
+We believe mobile players deserve a proper client experience, not just a basic launcher.
+
+Our project focuses on:
+
+- Bringing a dedicated Java client experience to Android.
+- Making Minecraft Java more accessible to mobile players.
+- Supporting the Bangladeshi Minecraft community.
+- Connecting players with Minecraft servers.
+- Providing useful customization and performance features.
+- Building a community-driven client ecosystem.
+
+Built with ambition. Made for mobile players. Connected with Bangladesh.
 
 ---
 
-## Contents
+✨ Features
 
-- [About the project](#about-the-project)
-- [Project vision](#project-vision)
-- [Minecraft version support](#minecraft-version-support)
-- [Features](#features)
-- [Server Hub](#server-hub)
-- [Screenshots](#screenshots)
-- [Compatibility and requirements](#compatibility-and-requirements)
-- [Download and installation](#download-and-installation)
-- [Updating the client](#updating-the-client)
-- [Troubleshooting](#troubleshooting)
-- [Reporting bugs](#reporting-bugs)
-- [Community and support](#community-and-support)
-- [Development documentation](#development-documentation)
-- [Roadmap](#roadmap)
-- [Disclaimer](#disclaimer)
-- [License](#license)
+ZEN CLIENT brings together multiple features designed to improve the Minecraft Java mobile experience.
 
-## About the project
+🚀 Performance & Optimization
 
-**ZEN CLIENT** is a Minecraft Java mobile client project for Android. It is built around the idea that mobile players should have access to a convenient, customizable way to play Minecraft Java Edition, with client-focused tools and community features in one experience.
+- Performance-focused configuration.
+- Device-oriented performance profiles.
+- FPS optimization options.
+- Graphics customization.
+- Balanced performance settings.
+- Mobile-friendly gameplay configuration.
 
-The project brings together a mobile-oriented client interface, game version selection, configuration options, supported customization features and access to a curated server experience. The exact availability of individual features may vary between client releases, game versions, device configurations and third-party components.
+🎮 Mobile Controls
 
-ZEN CLIENT is developed for players who want to enjoy Minecraft Java on an Android device while having a client experience designed with mobile use in mind.
+- Touch control support.
+- Mobile-friendly control experience.
+- Customized gameplay interaction.
+- Designed for Android devices.
 
-## Project vision
+🎨 Customization & Cosmetics
 
-The long-term vision is to grow ZEN CLIENT into a recognizable Minecraft Java mobile client project originating from Bangladesh and serving a wider international community.
+- Custom skin support.
+- Custom cape support.
+- Personalized client experience.
+- Client branding and UI customization.
 
-The project focuses on:
+🖥️ Client Experience
 
-- Making Minecraft Java version selection convenient on Android.
-- Providing a clear and usable mobile client interface.
-- Offering useful performance and configuration options.
-- Supporting supported skins, capes, controls and client customization.
-- Making multiplayer server discovery more convenient.
-- Listening to player feedback and improving the project over time.
-- Maintaining clear release information and documentation.
+- Customized ZEN CLIENT interface.
+- Client-focused settings.
+- Organized navigation.
+- Mobile-oriented user experience.
+- Minecraft Java gameplay support.
 
-ZEN CLIENT aims to contribute to the Minecraft mobile community through software development, documentation and community participation.
+🧩 Mod Support
 
-## Minecraft version support
+- Supported Minecraft modifications.
+- Customization through compatible mods.
+- Mod-based gameplay improvements.
+- Compatibility-focused configuration.
 
-ZEN CLIENT is intended to support Minecraft Java Edition version types across the Minecraft release cycle:
+🌐 Minecraft Server Hub
 
-| Version type | Description |
-|---|---|
-| Stable releases | Official full releases of Minecraft Java Edition |
-| Snapshots | Public development snapshots |
-| Pre-releases | Pre-release builds published ahead of a full release |
-| Release candidates | Release-candidate builds, when made available by the version catalogue and supported by the launcher |
+One of the key parts of ZEN CLIENT is its Minecraft Server Hub.
 
-The available versions are presented through the launcher's version selection experience. A version may require its own game files, libraries, assets or configuration before it can be launched.
+Players can discover and access supported Minecraft servers directly through the client experience.
 
-### Important compatibility notes
+Server Hub highlights:
 
-- Not every mod, mod loader, shader, resource pack or third-party component supports every Minecraft version.
-- A mod built for one Minecraft version may not work on another.
-- Snapshots and pre-releases may introduce changes that affect compatibility or stability.
-- Some older versions may have different runtime or library requirements.
-- Availability in the version list does not guarantee that every third-party modification is compatible.
-- Always check the selected version's requirements before installing additional components.
+- Featured Minecraft servers.
+- Server names and information.
+- Server status information where available.
+- Player count where supported.
+- Quick server access.
+- Community server discovery.
 
-Use stable releases when you prefer the established release branch. Use snapshots and pre-releases when you want to explore development builds and understand that they may be less stable.
+The goal is to make discovering Minecraft multiplayer communities easier for mobile players.
 
-## Features
+---
 
-### Minecraft Java version selection
+🌐 Server Hub
 
-ZEN CLIENT is designed to provide access to multiple Minecraft Java version types from the launcher.
+<p align="center">
+  <img src="assets/screenshots/server-hub.png" width="85%" alt="ZEN CLIENT Server Hub">
+</p>ZEN CLIENT aims to bring supported Minecraft servers together in one convenient location.
 
-- Stable release selection.
-- Snapshot selection.
-- Pre-release selection.
-- Version-specific game configuration.
-- Ability to choose a version before launching.
-- Version availability based on the launcher's version catalogue and supported runtime.
+Our server ecosystem is designed to help players discover different multiplayer experiences.
 
-### Mobile-focused client experience
+Server Categories
 
-- Interface designed for Android screens.
-- Navigation for launcher and client settings.
-- Mobile-oriented launch workflow.
-- Access to supported client options.
-- Clear presentation of selected game version and client information.
+Category| Description
+Survival| Classic survival gameplay
+SMP| Multiplayer survival communities
+PvP| Player versus player gameplay
+Lifesteal| Lifesteal-based multiplayer
+Practice| PvP practice environments
+Community| Community-hosted servers
 
-### Performance and configuration
+Server availability and categories depend on the servers currently supported by ZEN CLIENT.
 
-ZEN CLIENT includes or aims to provide configuration options intended to help players adjust the game experience for their devices.
+Server Information
 
-- Performance-oriented settings.
-- Device-conscious configuration choices.
-- Graphics and gameplay configuration where supported.
-- Options intended for different device capabilities.
-- Clear separation between client settings and Minecraft settings.
+Where supported, the Server Hub can display:
 
-Performance depends on the Android device, available memory, processor, graphics hardware, selected Minecraft version, installed modifications, render distance and other settings. No specific frame rate is guaranteed.
-
-### Controls
-
-- Mobile touch-control experience.
-- Control configuration where supported.
-- Options intended to make Java gameplay practical on a touchscreen.
-- Compatibility considerations for different game versions and control layouts.
-
-### Skins and capes
-
-ZEN CLIENT aims to provide supported cosmetic customization, including skin and cape features. Availability may depend on account type, service availability and the current client release.
-
-### Mod and content compatibility
-
-Minecraft modifications and other content may be used where supported by the selected game version and runtime.
-
-Before installing a mod, check:
-
-- Its Minecraft version requirement.
-- Its mod-loader requirement, if applicable.
-- Its dependencies.
-- Whether it is intended for client-side or server-side use.
-- Whether it is compatible with the device and runtime.
-
-### Server Hub
-
-The Server Hub is intended to make supported Minecraft multiplayer destinations easier to discover from the client.
-
-Depending on the server entry and current release, information may include:
-
-- Server name and description.
+- Server name.
 - Server address.
-- Game mode or category.
-- Availability or status information, where provided.
-- Player count, where provided by a supported status source.
-- A way to connect using the selected Minecraft version.
+- Online status.
+- Current player count.
+- Server description.
+- Join option.
 
-Server status and player counts can change and may not always be available. A listing does not imply ownership, partnership or endorsement by the server operator.
+---
 
-## Server Hub
-
-ZEN CLIENT may display supported community servers in a dedicated server discovery area.
-
-Potential categories include:
-
-| Category | Typical experience |
-|---|---|
-| Survival | Standard survival gameplay |
-| SMP | Community survival multiplayer |
-| PvP | Player-versus-player gameplay |
-| Practice | Practice and training environments |
-| Lifesteal | Lifesteal-style multiplayer |
-| Minigames | Short multiplayer game modes |
-| Community | Community-operated destinations |
-
-The categories above describe possible server types and do not guarantee that a server in every category is currently listed.
-
-Server operators are responsible for their own communities, rules, moderation, availability and content. Players should review a server's rules before joining.
-
-## Screenshots
-
-Replace the example paths below with genuine screenshots from the current ZEN CLIENT release.
+📸 Screenshots & Preview
 
 <p align="center">
-  <img src="assets/screenshots/home.png" width="48%" alt="ZEN CLIENT home screen">
-  <img src="assets/screenshots/settings.png" width="48%" alt="ZEN CLIENT settings">
-</p>
-<p align="center">
-  <img src="assets/screenshots/server-hub.png" width="48%" alt="ZEN CLIENT Server Hub">
-  <img src="assets/screenshots/gameplay.png" width="48%" alt="Minecraft gameplay">
-</p>
-<p align="center">
-  <img src="assets/screenshots/controls.png" width="48%" alt="Mobile controls">
+  <img src="assets/screenshots/home.png" width="48%" alt="ZEN CLIENT Home">
+  <img src="assets/screenshots/settings.png" width="48%" alt="ZEN CLIENT Settings">
+</p><p align="center">
+  <img src="assets/screenshots/server-hub.png" width="48%" alt="Server Hub">
+  <img src="assets/screenshots/gameplay.png" width="48%" alt="Minecraft Gameplay">
+</p><p align="center">
+  <img src="assets/screenshots/controls.png" width="48%" alt="Mobile Controls">
   <img src="assets/screenshots/cosmetics.png" width="48%" alt="Cosmetics">
-</p>
+</p>Screenshots will be updated as new client features and releases become available.
 
-If a screenshot is not yet available, remove its image line rather than leaving a broken image in the published README.
+---
 
-## Compatibility and requirements
+📱 Compatibility
 
-| Item | Information |
-|---|---|
-| Project | ZEN CLIENT |
-| Platform | Android |
-| Game edition | Minecraft Java Edition |
-| Version types | Stable releases, snapshots and pre-releases |
-| Current documented release | v1.1.0 |
-| Project website | https://zenclient.bond/ |
-| Community | https://dsc.gg/zenclientofficial |
+Information| Details
+Client Name| ZEN CLIENT
+Platform| Android
+Game Edition| Minecraft Java Edition
+Target Minecraft Version| 1.21.11
+Latest Release| v1.1.0
+Release Channel| Stable
+Distribution| Official Website
+Project Origin| Bangladesh
 
-Device requirements may vary by Minecraft version and selected configuration. Check the official release notes and in-app information for the requirements of a particular release.
+---
 
-## Download and installation
+📥 Download & Installation
 
-Download ZEN CLIENT from the official website:
+Download ZEN CLIENT
 
-**https://zenclient.bond/**
+<p align="center">
+  <a href="https://zenclient.bond/">
+    <img src="https://img.shields.io/badge/DOWNLOAD-ZEN%20CLIENT-7C3AED?style=for-the-badge&logo=android&logoColor=white" alt="Download ZEN CLIENT">
+  </a>
+</p>Get the latest available release from our official website.
 
-General installation steps:
+Official Download: https://zenclient.bond/
 
-1. Open the official ZEN CLIENT website.
-2. Choose the available release.
-3. Download the APK provided for that release.
-4. Review Android's installation prompts and permissions.
-5. Open ZEN CLIENT after installation.
-6. Select the Minecraft Java version you want to use.
-7. Review the selected version's settings and requirements.
-8. Sign in using an account method supported by the current release.
-9. Launch the game.
+Installation Guide
 
-Only download installation packages from sources you trust. Avoid unofficial APKs that claim to be modified or repackaged versions of ZEN CLIENT.
+1. Visit the official ZEN CLIENT website.
+2. Download the latest available APK.
+3. Open the downloaded APK.
+4. Follow Android's installation instructions.
+5. Launch ZEN CLIENT.
+6. Configure your preferred settings.
+7. Sign in using a supported account method.
+8. Start your Minecraft Java experience.
 
-## Updating the client
+---
 
-When a new ZEN CLIENT release is published:
+🔄 Releases & Updates
 
-1. Read the release notes.
-2. Check the release version and compatibility information.
-3. Download the update from the official website.
-4. Follow the installation instructions supplied with the release.
-5. Review any changed settings or known issues.
+ZEN CLIENT is continuously evolving.
 
-A ZEN CLIENT application update and a Minecraft game-version update are separate things. Updating the client does not necessarily mean that every game version or third-party mod has also been updated.
+Our releases aim to improve the client experience, introduce features and address reported issues.
 
-## Troubleshooting
+Version| Release Channel
+v1.1.0| Stable
+v1.0.0| Previous Release
 
-### A selected Minecraft version does not launch
+For the latest updates, visit our official website and Discord community.
 
-Check whether the required game files have completed downloading, whether the device meets the version's requirements and whether the selected configuration is compatible.
+Release Website: https://zenclient.bond/
 
-### A mod does not load
+---
 
-Confirm that the mod matches the selected Minecraft version and the required mod loader. Review the mod's dependencies and documentation.
+🛠️ Development Roadmap
 
-### Performance is inconsistent
+Our long-term development direction includes:
 
-Try reviewing the in-game graphics settings and the client configuration. Performance varies between devices and game versions.
+- [x] Initial ZEN CLIENT release.
+- [x] Stable release channel.
+- [x] Official website.
+- [x] Official Discord community.
+- [x] Minecraft Java mobile client experience.
+- [ ] Further performance improvements.
+- [ ] More customization options.
+- [ ] Expanded server ecosystem.
+- [ ] Additional client UI improvements.
+- [ ] More mobile control customization.
+- [ ] Expanded cosmetics experience.
+- [ ] More community-driven features.
 
-### A server cannot be joined
+Roadmap items represent development goals, not guaranteed release dates.
 
-Check the server address, server availability, account requirements, network connection and whether the selected Minecraft version is supported by that server.
+---
 
-### The application closes unexpectedly
+🐛 Bug Reports & Support
 
-Record the ZEN CLIENT version, Android version, device model, selected Minecraft version and any available error information. Submit a bug report without including passwords or authentication tokens.
+Found an issue while using ZEN CLIENT?
 
-## Reporting bugs
+We appreciate bug reports and feedback from the community.
 
-Use the repository's Issues section to report reproducible problems, if Issues are enabled.
+When reporting a problem, please provide:
 
-Before submitting:
+- Device model.
+- Android version.
+- ZEN CLIENT version.
+- Minecraft version.
+- Description of the issue.
+- Steps to reproduce the issue.
+- Screenshots or logs, if available.
 
-- Search existing issues for the same problem.
-- Use the Bug Report template.
-- Provide the exact client and Minecraft versions.
-- Explain the steps that lead to the issue.
-- Include relevant logs or screenshots after removing private information.
+Where to Get Support
 
-Do not publish passwords, session tokens, account credentials or other sensitive information.
+- Discord: https://dsc.gg/zenclientofficial
+- Website: https://zenclient.bond/
 
-## Suggesting features
+Please avoid sharing passwords, access tokens or other private account information in bug reports.
 
-Feature suggestions are welcome. Use the Feature Request template and explain the problem your idea solves, how the feature could work and why it would improve the experience.
+---
 
-Suggestions are reviewed by maintainers. Submission does not guarantee that a feature will be implemented.
+🤝 Community & Contributors
 
-## Community and support
+ZEN CLIENT is more than a client project. We want to build an active community around Minecraft Java on Android.
 
-Official website: https://zenclient.bond/
+Our community is a place to:
 
-Official Discord: https://dsc.gg/zenclientofficial
+- Discuss Minecraft Java mobile gameplay.
+- Share suggestions and feedback.
+- Report bugs.
+- Discover supported servers.
+- Get release announcements.
+- Participate in community activities.
+- Connect with other Minecraft players.
 
-The community is the place to follow announcements, discuss the project, share feedback and ask for help. Please communicate respectfully and follow the rules of the relevant community spaces.
+Join Our Discord
 
-## Development documentation
+<p align="center">
+  <a href="https://dsc.gg/zenclientofficial">
+    <img src="https://img.shields.io/badge/JOIN%20OUR%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
+  </a>
+</p>Discord: https://dsc.gg/zenclientofficial
 
-The repository includes separate documents for project participation and maintenance:
+---
 
-- `CHANGELOG.md` — release history and notable changes.
-- `CONTRIBUTING.md` — contribution process and expectations.
-- `CODE_OF_CONDUCT.md` — community standards.
-- `SECURITY.md` — security reporting guidance.
-- `ROADMAP.md` — development direction.
-- `SUPPORT.md` — support and troubleshooting information.
-- `LICENSE` — applicable licensing terms.
+💡 Why ZEN CLIENT?
 
-## Roadmap
+We want to create an experience where mobile players can enjoy Minecraft Java with useful client features and a dedicated community.
 
-The roadmap describes development direction rather than guaranteed delivery dates. See [`ROADMAP.md`](ROADMAP.md) for the current list of completed, planned and in-progress work.
+Our Focus| Our Goal
+Performance| Better-configured mobile gameplay
+Customization| More ways to personalize the experience
+Accessibility| A convenient Android experience
+Community| Connecting Minecraft players
+Innovation| Continuously improving the client
+Bangladesh| Growing the local Minecraft ecosystem
 
-## Disclaimer
+---
 
-ZEN CLIENT is an independent third-party project. It is not affiliated with, endorsed by, sponsored by or officially associated with Mojang Studios or Microsoft.
+❓ Frequently Asked Questions
 
-Minecraft is a trademark of Mojang Studios and Microsoft. All third-party names, trademarks and assets remain the property of their respective owners.
+Q: What is ZEN CLIENT?
 
-## License
+A: ZEN CLIENT is a Minecraft Java mobile client project designed for Android devices.
 
-Unless a separate notice says otherwise, original ZEN CLIENT materials are subject to the terms in the repository's `LICENSE` file. Third-party components remain subject to their own licenses.
+Q: Which Minecraft version does it target?
+
+A: Minecraft Java Edition 1.21.11.
+
+Q: Is ZEN CLIENT available for Android?
+
+A: Yes. ZEN CLIENT is designed for Android.
+
+Q: Where can I download it?
+
+A: From the official website: https://zenclient.bond/
+
+Q: Where can I get support?
+
+A: Join our official Discord community.
+
+Q: Does ZEN CLIENT support customization?
+
+A: Yes. It includes client customization features such as supported skins, capes and settings.
+
+Q: Can I suggest new features?
+
+A: Yes! Share your ideas through our Discord community.
+
+---
+
+🔐 Security & Privacy
+
+We encourage users to download ZEN CLIENT only from official distribution sources.
+
+If you discover a security vulnerability, please contact the project team through the official community.
+
+Never share your private account credentials or authentication tokens publicly.
+
+---
+
+📜 Disclaimer
+
+ZEN CLIENT is an independent third-party Minecraft Java mobile client project.
+
+Minecraft is a trademark of Mojang Studios and Microsoft. ZEN CLIENT is not affiliated with, endorsed by, or officially associated with Mojang Studios or Microsoft.
+
+All respective trademarks and intellectual property belong to their owners.
+
+---
+
+📄 License
+
+Refer to the repository's "LICENSE" file for applicable licensing terms.
 
 ---
 
 <p align="center">
-  <strong>ZEN CLIENT</strong><br>
-  Play Minecraft Java on Mobile.<br>
-  Made for the Minecraft mobile community.
-</p>
-<p align="center">
-  <a href="https://zenclient.bond/">Website</a> ·
+  <img src="assets/logo.png" width="75" alt="ZEN CLIENT Logo">
+</p><h2 align="center">ZEN CLIENT</h2><p align="center">
+  <strong>Play Minecraft Java on Mobile.</strong>
+  <br><br>
+  Proudly built for the Minecraft mobile community.
+  <br>
+  Made in Bangladesh 🇧🇩
+</p><p align="center">
+  <a href="https://zenclient.bond/">Website</a> •
   <a href="https://dsc.gg/zenclientofficial">Discord</a>
+</p><p align="center">
+  © 2027 ZEN CLIENT. All rights reserved.
 </p>
