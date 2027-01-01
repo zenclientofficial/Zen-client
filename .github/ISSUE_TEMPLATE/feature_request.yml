@@ -1,0 +1,58 @@
+name: Feature Request
+description: Suggest an improvement or feature for ZEN CLIENT
+title: "[FEATURE]: "
+labels:
+  - enhancement
+  - needs-review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a clear and constructive idea for improving ZEN CLIENT.
+
+  - type: input
+    id: feature_name
+    attributes:
+      label: Feature name
+      placeholder: "Enter a short feature name"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Explain the user need or current limitation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe your proposed feature
+      description: Explain how it should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+      description: Explain how this would improve the client or user experience.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      validations:
+        required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add mockups or references if useful.
+    validations:
+      required: false

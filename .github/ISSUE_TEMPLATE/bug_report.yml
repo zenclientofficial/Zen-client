@@ -1,0 +1,102 @@
+name: Bug Report
+description: Report a reproducible issue with ZEN CLIENT
+title: "[BUG]: "
+labels:
+  - bug
+  - needs-review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve ZEN CLIENT.
+        Do not include passwords, session tokens, private keys or other credentials.
+
+  - type: input
+    id: client_version
+    attributes:
+      label: ZEN CLIENT version
+      placeholder: "v1.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: "Enter your device model"
+    validations:
+      required: true
+
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "Enter your Android version"
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft_version
+    attributes:
+      label: Minecraft Java version
+      placeholder: "Example: exact version number"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: version_type
+    attributes:
+      label: Minecraft version type
+      options:
+        - Stable release
+        - Snapshot
+        - Pre-release
+        - Release candidate
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the problem
+      description: Explain what happened and what you expected.
+      placeholder: "A clear description of the issue..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ZEN CLIENT
+        2. Select a Minecraft version
+        3. Try to launch
+        4. Describe the result
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods or additional components
+      description: List relevant mods, loaders or dependencies, if applicable.
+      placeholder: "Leave blank if not applicable."
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message or logs
+      description: Remove personal information and credentials before posting.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+    validations:
+      required: false
